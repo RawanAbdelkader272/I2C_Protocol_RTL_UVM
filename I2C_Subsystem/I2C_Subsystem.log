@@ -1,0 +1,125 @@
+# vsim -coverage -voptargs="+acc +cover=bcfst" work.I2C_Subsystem_top -classdebug -uvmcontrol=all -logfile I2C_Subsystem.log 
+# Start time: 12:53:48 on Dec 24,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-13408) Code coverage will be disabled for some DUs/packages/classes and source files.
+# ** Note: (vopt-143) Recognized 1 FSM in module "I2C_Slave_Protocol_Engine(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "I2C_Slave_Protocol_Engine(fast__1)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.I2C_shared_pkg(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.I2C_Master_sequence_item_pkg(fast)
+# Loading work.I2C_Master_base_sequence_pkg(fast)
+# Loading work.I2C_Subsystem_fifo_sequence_pkg(fast)
+# Loading work.I2C_Subsystem_register_sequence_pkg(fast)
+# Loading work.I2C_Master_directed_illegal_sequence_pkg(fast)
+# Loading work.I2C_Master_sequencer_pkg(fast)
+# Loading work.I2C_Subsystem_virtual_sequence_pkg(fast)
+# Loading work.I2C_Subsystem_randomized_sequence_pkg(fast)
+# Loading work.I2C_Master_reset_sequence_pkg(fast)
+# Loading work.I2C_Master_interface(fast)
+# Loading work.I2C_Slave_interface(fast)
+# Loading work.I2C_Slave_sequence_item_pkg(fast)
+# Loading work.I2C_Slave_coverage_collector_pkg(fast)
+# Loading work.I2C_Slave_scoreboard_pkg(fast)
+# Loading work.I2C_Slave_config_pkg(fast)
+# Loading work.I2C_Slave_driver_pkg(fast)
+# Loading work.I2C_Slave_monitor_pkg(fast)
+# Loading work.I2C_Slave_sequencer_pkg(fast)
+# Loading work.I2C_Slave_agent_pkg(fast)
+# Loading work.I2C_Master_coverage_collector_pkg(fast)
+# Loading work.I2C_Master_scoreboard_pkg(fast)
+# Loading work.I2C_Master_config_pkg(fast)
+# Loading work.I2C_Master_driver_pkg(fast)
+# Loading work.I2C_Master_monitor_pkg(fast)
+# Loading work.I2C_Master_agent_pkg(fast)
+# Loading work.I2C_Subsystem_env_pkg(fast)
+# Loading work.I2C_Subsystem_test_pkg(fast)
+# Loading work.I2C_Subsystem_top_sv_unit(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.I2C_Subsystem_top(fast)
+# Loading work.I2C_Master_interface(fast__2)
+# Loading work.I2C_Slave_interface(fast__2)
+# Loading work.I2C_Subsystem(fast)
+# Loading work.I2C_Master(fast)
+# Loading work.I2C_Master_SVA(fast)
+# Loading work.I2C_Register_Slave(fast)
+# Loading work.I2C_Slave_Protocol_Engine(fast)
+# Loading work.I2C_Slave_SVA(fast)
+# Loading work.I2C_Register_SVA(fast)
+# Loading work.I2C_FIFO_Slave(fast)
+# Loading work.I2C_Slave_Protocol_Engine(fast__1)
+# Loading work.I2C_Slave_SVA(fast__1)
+# Loading work.I2C_FIFO_SVA(fast)
+# Loading work.I2C_bus_SVA(fast)
+# Loading C:/questasim64_2021.1/uvm-1.1d\win64\uvm_dpi.dll
+# .main_pane.wave.interior.cs.body.pw.wf
+# 0
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(all)
+# UVM_INFO @ 0: reporter [RNTST] Running test I2C_Subsystem_test_class...
+# **************************************************************************
+# * Questa UVM Transaction Recording Turned ON.                            *
+# * recording_detail has been set.                                         *
+# *  To turn off, set 'recording_detail' to off:                           *
+# * uvm_config_db#(int)            ::set(null, "", "recording_detail", 0); *
+# * uvm_config_db#(uvm_bitstream_t)::set(null, "", "recording_detail", 0); *
+# **************************************************************************
+# UVM_INFO I2C_Subsystem_test.sv(55) @ 14458350: uvm_test_top [run_phase] finish randomized test
+# UVM_INFO I2C_Subsystem_virtual_sequence.sv(37) @ 14458350: reporter@@virtual_sequence [I2C_Subsystem_virtual_sequence_class] virtual_seq: Inside Body
+# UVM_INFO I2C_Subsystem_virtual_sequence.sv(43) @ 15213190: reporter@@virtual_sequence [run_phase] finish system register test
+# UVM_INFO I2C_Subsystem_virtual_sequence.sv(45) @ 15607170: reporter@@virtual_sequence [run_phase] finish system FIFO test
+# UVM_INFO I2C_Subsystem_virtual_sequence.sv(47) @ 15622910: reporter@@virtual_sequence [run_phase] finish system illegal test
+# UVM_INFO I2C_Subsystem_test.sv(57) @ 15622910: uvm_test_top [run_phase] finish directed test
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 15623910: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO I2C_Master_scoreboard.sv(114) @ 15623910: uvm_test_top.test_env.env_master_scoreboard [report_phase] correct case = 2232 , wrong case = 0
+# UVM_INFO I2C_Slave_scoreboard.sv(151) @ 15623910: uvm_test_top.test_env.env_slave_scoreboard [report_phase] correct case = 1948 , wrong case = 0
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   12
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [I2C_Subsystem_virtual_sequence_class]     1
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [report_phase]     2
+# [run_phase]     5
+# ** Note: $finish    : C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 15623910 ns  Iteration: 54  Instance: /I2C_Subsystem_top
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# 0
+quit -sim
+# Saving coverage database on exit...
+# End time: 12:56:26 on Dec 24,2026, Elapsed time: 0:02:38
+# Errors: 0, Warnings: 1
+vcover report I2C_Subsystem.ucdb -details -annotate -all -output I2C_Subsystem_coverage.txt
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 12:56:32 on Dec 24,2026
+# vcover report I2C_Subsystem.ucdb -details -annotate -all -output I2C_Subsystem_coverage.txt 
+# End time: 12:56:32 on Dec 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

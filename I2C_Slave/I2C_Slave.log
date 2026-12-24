@@ -1,0 +1,290 @@
+# vsim -coverage -voptargs="+acc +cover=bcfst" work.I2C_Slave_top -classdebug -uvmcontrol=all -logfile I2C_Slave.log 
+# Start time: 12:39:44 on Dec 24,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-13408) Code coverage will be disabled for some DUs/packages/classes and source files.
+# ** Note: (vopt-143) Recognized 1 FSM in module "I2C_Slave_Protocol_Engine(fast__1)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "I2C_Slave_Protocol_Engine(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.I2C_shared_pkg(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.I2C_Slave_sequence_item_pkg(fast)
+# Loading work.I2C_Slave_base_sequence_pkg(fast)
+# Loading work.I2C_Slave_directed_scan_sequence_pkg(fast)
+# Loading work.I2C_Slave_directed_fifo_sequence_pkg(fast)
+# Loading work.I2C_Slave_directed_register_sequence_pkg(fast)
+# Loading work.I2C_Slave_sequencer_pkg(fast)
+# Loading work.I2C_Slave_virtual_sequence_pkg(fast)
+# Loading work.I2C_Slave_randomized_sequence_pkg(fast)
+# Loading work.I2C_Slave_reset_sequence_pkg(fast)
+# Loading work.I2C_Slave_interface(fast)
+# Loading work.I2C_Slave_coverage_collector_pkg(fast)
+# Loading work.I2C_Slave_scoreboard_pkg(fast)
+# Loading work.I2C_Slave_config_pkg(fast)
+# Loading work.I2C_Slave_driver_pkg(fast)
+# Loading work.I2C_Slave_monitor_pkg(fast)
+# Loading work.I2C_Slave_agent_pkg(fast)
+# Loading work.I2C_Slave_env_pkg(fast)
+# Loading work.I2C_Slave_test_pkg(fast)
+# Loading work.I2C_Slave_top_sv_unit(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.I2C_Slave_top(fast)
+# Loading work.I2C_Slave_interface(fast__2)
+# Loading work.I2C_Register_Slave(fast)
+# Loading work.I2C_Slave_Protocol_Engine(fast)
+# Loading work.I2C_Slave_SVA(fast)
+# Loading work.I2C_Register_SVA(fast)
+# Loading work.I2C_FIFO_Slave(fast)
+# Loading work.I2C_Slave_Protocol_Engine(fast__1)
+# Loading work.I2C_Slave_SVA(fast__1)
+# Loading work.I2C_FIFO_SVA(fast)
+# Loading work.I2C_bus_SVA(fast)
+# Loading C:/questasim64_2021.1/uvm-1.1d\win64\uvm_dpi.dll
+# .main_pane.wave.interior.cs.body.pw.wf
+# 0
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(all)
+# UVM_INFO @ 0: reporter [RNTST] Running test I2C_Slave_test_class...
+# **************************************************************************
+# * Questa UVM Transaction Recording Turned ON.                            *
+# * recording_detail has been set.                                         *
+# *  To turn off, set 'recording_detail' to off:                           *
+# * uvm_config_db#(int)            ::set(null, "", "recording_detail", 0); *
+# * uvm_config_db#(uvm_bitstream_t)::set(null, "", "recording_detail", 0); *
+# **************************************************************************
+# UVM_INFO I2C_Slave_test.sv(55) @ 13185890: uvm_test_top [run_phase] finish randomized test
+# UVM_INFO I2C_Slave_virtual_sequence.sv(36) @ 13185890: reporter@@virtual_sequence [I2C_Slave_virtual_sequence_class] virtual_seq: Inside Body
+# UVM_INFO I2C_Slave_virtual_sequence.sv(42) @ 14177040: reporter@@virtual_sequence [run_phase] finish directed register test
+# UVM_INFO I2C_Slave_virtual_sequence.sv(44) @ 14541240: reporter@@virtual_sequence [run_phase] finish directed FIFO test
+# UVM_INFO I2C_Slave_virtual_sequence.sv(46) @ 15730680: reporter@@virtual_sequence [run_phase] finish directed bus scan test
+# UVM_INFO I2C_Slave_test.sv(57) @ 15730680: uvm_test_top [run_phase] finish directed test
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 15731680: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO I2C_Slave_scoreboard.sv(151) @ 15731680: uvm_test_top.test_env.env_scoreboard [report_phase] correct case = 2079 , wrong case = 0
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   11
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [I2C_Slave_virtual_sequence_class]     1
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [report_phase]     1
+# [run_phase]     5
+# ** Note: $finish    : C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 15731680 ns  Iteration: 54  Instance: /I2C_Slave_top
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# 0
+quit -sim
+# Saving coverage database on exit...
+# End time: 12:41:30 on Dec 24,2026, Elapsed time: 0:01:46
+# Errors: 0, Warnings: 1
+vcover report I2C_Slave.ucdb -details -annotate -all -output I2C_Slave_coverage.txt
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 12:41:44 on Dec 24,2026
+# vcover report I2C_Slave.ucdb -details -annotate -all -output I2C_Slave_coverage.txt 
+# End time: 12:41:44 on Dec 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+cd {C:/Users/Safinaz Mohamed/Downloads/I2C_Protocol_RTL_UVM/I2C_Protocol_RTL_UVM/I2C_Subsystem}
+do run.do
+# ../I2C_Common ../I2C_Master ../I2C_Slave
+# file2ea11900
+# // compile order: shared package, interfaces, UVM parts (dependencies first), RTL, assertions, top
+# I2C_shared_pkg.sv
+# I2C_Master_interface.sv
+# I2C_Slave_interface.sv
+# I2C_Master_config.sv
+# I2C_Master_sequence_item.sv
+# I2C_Master_sequencer.sv
+# I2C_Master_base_sequence.sv
+# I2C_Master_reset_sequence.sv
+# I2C_Master_directed_illegal_sequence.sv
+# I2C_Master_driver.sv
+# I2C_Master_monitor.sv
+# I2C_Master_agent.sv
+# I2C_Master_scoreboard.sv
+# I2C_Master_coverage_collector.sv
+# I2C_Slave_config.sv
+# I2C_Slave_sequence_item.sv
+# I2C_Slave_sequencer.sv
+# I2C_Slave_driver.sv
+# I2C_Slave_monitor.sv
+# I2C_Slave_agent.sv
+# I2C_Slave_scoreboard.sv
+# I2C_Slave_coverage_collector.sv
+# I2C_Subsystem_register_sequence.sv
+# I2C_Subsystem_fifo_sequence.sv
+# I2C_Subsystem_randomized_sequence.sv
+# I2C_Subsystem_virtual_sequence.sv
+# I2C_Subsystem_env.sv
+# I2C_Subsystem_test.sv
+# I2C_Master.sv
+# I2C_Slave_Protocol_Engine.sv
+# I2C_Register_Slave.sv
+# I2C_FIFO_Slave.sv
+# I2C_Subsystem.sv
+# I2C_Master_SVA.sv
+# I2C_Slave_SVA.sv
+# I2C_bus_SVA.sv
+# I2C_Subsystem_top.sv
+# 
+# ** Error: I2C_shared_pkg.sv was changed here, but it is a copy. Make the change in ../I2C_Common/I2C_shared_pkg.sv, delete the copy, and run again.
+# Error in macro ./run.do line 29
+# I2C_shared_pkg.sv was changed here, but it is a copy. Make the change in ../I2C_Common/I2C_shared_pkg.sv, delete the copy, and run again.
+#     while executing
+# "error "$name was changed here, but it is a copy. Make the change in $original, delete the copy, and run again.""
+#     ("foreach" body line 5)
+#     invoked from within
+# "foreach folder $shared_folders {
+#         set original $folder/$name
+#         if {![file exists $original]} { continue }
+#         if {[file exists $name]..."
+#     ("foreach" body line 4)
+#     invoked from within
+# "foreach line $lines {
+#     set name [string trim $line]
+#     if {$name eq "" || [string match "//*" $name]} { continue }
+#     foreach folder $shared_fold..."
+do run.do
+# ../I2C_Common ../I2C_Master ../I2C_Slave
+# file2f3128a0
+# // compile order: shared package, interfaces, UVM parts (dependencies first), RTL, assertions, top
+# I2C_shared_pkg.sv
+# I2C_Master_interface.sv
+# I2C_Slave_interface.sv
+# I2C_Master_config.sv
+# I2C_Master_sequence_item.sv
+# I2C_Master_sequencer.sv
+# I2C_Master_base_sequence.sv
+# I2C_Master_reset_sequence.sv
+# I2C_Master_directed_illegal_sequence.sv
+# I2C_Master_driver.sv
+# I2C_Master_monitor.sv
+# I2C_Master_agent.sv
+# I2C_Master_scoreboard.sv
+# I2C_Master_coverage_collector.sv
+# I2C_Slave_config.sv
+# I2C_Slave_sequence_item.sv
+# I2C_Slave_sequencer.sv
+# I2C_Slave_driver.sv
+# I2C_Slave_monitor.sv
+# I2C_Slave_agent.sv
+# I2C_Slave_scoreboard.sv
+# I2C_Slave_coverage_collector.sv
+# I2C_Subsystem_register_sequence.sv
+# I2C_Subsystem_fifo_sequence.sv
+# I2C_Subsystem_randomized_sequence.sv
+# I2C_Subsystem_virtual_sequence.sv
+# I2C_Subsystem_env.sv
+# I2C_Subsystem_test.sv
+# I2C_Master.sv
+# I2C_Slave_Protocol_Engine.sv
+# I2C_Register_Slave.sv
+# I2C_FIFO_Slave.sv
+# I2C_Subsystem.sv
+# I2C_Master_SVA.sv
+# I2C_Slave_SVA.sv
+# I2C_bus_SVA.sv
+# I2C_Subsystem_top.sv
+# 
+# 0
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 12:53:46 on Dec 24,2026
+# vlog -reportprogress 300 -f src_files.list "+cover" -covercells 
+# -- Compiling package I2C_shared_pkg
+# -- Compiling interface I2C_Master_interface
+# -- Compiling interface I2C_Slave_interface
+# -- Compiling package I2C_Master_config_pkg
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# ** Note: (vlog-2286) I2C_Master_config.sv(9): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Compiling package I2C_Master_sequence_item_pkg
+# -- Importing package I2C_shared_pkg
+# -- Compiling package I2C_Master_sequencer_pkg
+# -- Importing package I2C_Master_sequence_item_pkg
+# -- Compiling package I2C_Master_base_sequence_pkg
+# -- Compiling package I2C_Master_reset_sequence_pkg
+# -- Importing package I2C_Master_base_sequence_pkg
+# -- Compiling package I2C_Master_directed_illegal_sequence_pkg
+# -- Compiling package I2C_Master_driver_pkg
+# -- Importing package I2C_Master_config_pkg
+# -- Compiling package I2C_Master_monitor_pkg
+# -- Compiling package I2C_Master_agent_pkg
+# -- Importing package I2C_Master_sequencer_pkg
+# -- Importing package I2C_Master_monitor_pkg
+# -- Importing package I2C_Master_driver_pkg
+# -- Compiling package I2C_Master_scoreboard_pkg
+# -- Compiling package I2C_Master_coverage_collector_pkg
+# -- Compiling package I2C_Slave_config_pkg
+# -- Compiling package I2C_Slave_sequence_item_pkg
+# -- Compiling package I2C_Slave_sequencer_pkg
+# -- Importing package I2C_Slave_sequence_item_pkg
+# -- Compiling package I2C_Slave_driver_pkg
+# -- Importing package I2C_Slave_config_pkg
+# -- Compiling package I2C_Slave_monitor_pkg
+# -- Compiling package I2C_Slave_agent_pkg
+# -- Importing package I2C_Slave_sequencer_pkg
+# -- Importing package I2C_Slave_monitor_pkg
+# -- Importing package I2C_Slave_driver_pkg
+# -- Compiling package I2C_Slave_scoreboard_pkg
+# -- Compiling package I2C_Slave_coverage_collector_pkg
+# -- Compiling package I2C_Subsystem_register_sequence_pkg
+# -- Compiling package I2C_Subsystem_fifo_sequence_pkg
+# -- Compiling package I2C_Subsystem_randomized_sequence_pkg
+# -- Compiling package I2C_Subsystem_virtual_sequence_pkg
+# -- Importing package I2C_Master_directed_illegal_sequence_pkg
+# -- Importing package I2C_Subsystem_register_sequence_pkg
+# -- Importing package I2C_Subsystem_fifo_sequence_pkg
+# -- Compiling package I2C_Subsystem_env_pkg
+# -- Importing package I2C_Master_agent_pkg
+# -- Importing package I2C_Master_scoreboard_pkg
+# -- Importing package I2C_Master_coverage_collector_pkg
+# -- Importing package I2C_Slave_agent_pkg
+# -- Importing package I2C_Slave_scoreboard_pkg
+# -- Importing package I2C_Slave_coverage_collector_pkg
+# -- Compiling package I2C_Subsystem_test_pkg
+# -- Importing package I2C_Subsystem_env_pkg
+# -- Importing package I2C_Master_reset_sequence_pkg
+# -- Importing package I2C_Subsystem_randomized_sequence_pkg
+# -- Importing package I2C_Subsystem_virtual_sequence_pkg
+# -- Compiling module I2C_Master
+# -- Compiling module I2C_Slave_Protocol_Engine
+# -- Compiling module I2C_Register_Slave
+# -- Compiling module I2C_FIFO_Slave
+# -- Compiling module I2C_Subsystem
+# -- Compiling module I2C_Master_SVA
+# -- Compiling module I2C_Slave_SVA
+# -- Compiling module I2C_Register_SVA
+# -- Compiling module I2C_FIFO_SVA
+# -- Compiling module I2C_bus_SVA
+# -- Compiling package I2C_Subsystem_top_sv_unit
+# -- Importing package I2C_Subsystem_test_pkg
+# -- Compiling module I2C_Subsystem_top
+# 
+# Top level modules:
+# 	I2C_Subsystem_top
+# End time: 12:53:48 on Dec 24,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0

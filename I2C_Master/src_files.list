@@ -1,0 +1,25 @@
+// compile order: shared package, interfaces, UVM parts (dependencies first), RTL, assertions, top
+I2C_shared_pkg.sv
+I2C_Master_interface.sv
+I2C_Master_config.sv
+I2C_Master_sequence_item.sv
+I2C_Master_sequencer.sv
+I2C_Master_base_sequence.sv
+I2C_Master_reset_sequence.sv
+I2C_Master_randomized_sequence.sv
+I2C_Master_directed_write_sequence.sv
+I2C_Master_directed_read_sequence.sv
+I2C_Master_directed_stretch_sequence.sv
+I2C_Master_directed_illegal_sequence.sv
+I2C_Master_virtual_sequence.sv
+I2C_Master_driver.sv
+I2C_Master_monitor.sv
+I2C_Master_agent.sv
+I2C_Master_scoreboard.sv
+I2C_Master_coverage_collector.sv
+I2C_Master_env.sv
+I2C_Master_test.sv
+I2C_Master.sv
+I2C_Master_SVA.sv
+I2C_bus_SVA.sv
+I2C_Master_top.sv

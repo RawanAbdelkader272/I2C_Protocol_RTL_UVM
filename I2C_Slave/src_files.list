@@ -1,0 +1,26 @@
+// compile order: shared package, interfaces, UVM parts (dependencies first), RTL, assertions, top
+I2C_shared_pkg.sv
+I2C_Slave_interface.sv
+I2C_Slave_config.sv
+I2C_Slave_sequence_item.sv
+I2C_Slave_sequencer.sv
+I2C_Slave_base_sequence.sv
+I2C_Slave_reset_sequence.sv
+I2C_Slave_randomized_sequence.sv
+I2C_Slave_directed_register_sequence.sv
+I2C_Slave_directed_fifo_sequence.sv
+I2C_Slave_directed_scan_sequence.sv
+I2C_Slave_virtual_sequence.sv
+I2C_Slave_driver.sv
+I2C_Slave_monitor.sv
+I2C_Slave_agent.sv
+I2C_Slave_scoreboard.sv
+I2C_Slave_coverage_collector.sv
+I2C_Slave_env.sv
+I2C_Slave_test.sv
+I2C_Slave_Protocol_Engine.sv
+I2C_Register_Slave.sv
+I2C_FIFO_Slave.sv
+I2C_Slave_SVA.sv
+I2C_bus_SVA.sv
+I2C_Slave_top.sv

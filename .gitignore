@@ -1,0 +1,24 @@
+# QuestaSim build and run files
+work/
+transcript
+modelsim.ini
+*.wlf
+wlf*
+*.ucdb
+*.vstf
+*stacktrace.vstf
+*.cr.mti
+*.mpf
+certe_dump.xml
+covhtmlreport/
+
+# shared files that run.do copies into the bench folders
+I2C_Master/I2C_shared_pkg.sv
+I2C_Master/I2C_bus_SVA.sv
+I2C_Slave/I2C_shared_pkg.sv
+I2C_Slave/I2C_bus_SVA.sv
+I2C_Subsystem/*.sv
+!I2C_Subsystem/I2C_Subsystem*.sv
+
+# personal notes
+*.local.md
